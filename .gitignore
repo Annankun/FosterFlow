@@ -1,0 +1,16 @@
+# --- Private research data (never commit) ---
+# Store completed interview notes, survey exports, and recordings here.
+private/
+*.recording.*
+
+# --- Secrets and local configuration ---
+.env
+.env.*
+!.env.example
+
+# --- OS and editor files ---
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
